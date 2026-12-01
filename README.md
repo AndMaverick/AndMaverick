@@ -17,6 +17,8 @@ I worked at OpenAI, led AI for product experience at Spotify for a platform serv
 
 What follows is not a portfolio of demos. Each repository is a working, tested answer to a problem that organizations are paying real money to get wrong. Find the problem you recognize.
 
+Six of the tools below (route.sense, eval.forge, drift.watch, prompt.vault, agent.trace and context.engine) are now proprietary AndMaverick software and are no longer published as open source. Their earlier public releases keep their MIT licence, and the published drift.watch baseline still runs in the Control Room. To see one working against your own architecture, [begin a conversation](https://calendly.com/andmaverick?utm_source=github&utm_medium=profile&utm_campaign=proprietary).
+
 ---
 
 ## The Control Room
@@ -66,7 +68,7 @@ For leaders allocating real budget to AI infrastructure. Read the thinking first
 | [token.econ](https://github.com/AndMaverick/token.econ) | Does this product make money per user, and what price hits the margin we want? |
 | [roi.lens](https://github.com/AndMaverick/roi.lens) | What is the ROI of this use case as a range with odds, not one hopeful number? |
 | [build.buy](https://github.com/AndMaverick/build.buy) | Build or buy, over five years, at our cost of capital? |
-| [route.sense](https://github.com/AndMaverick/route.sense) | Which model actually earns its cost on our traffic? |
+| **route.sense** (proprietary) | Which model actually earns its cost on our traffic? |
 
 ### II. Reliability, safety, and governance
 
@@ -74,12 +76,12 @@ For organizations running systems whose failures have consequences. Read the thi
 
 | Repository | The question it answers |
 |---|---|
-| [eval.forge](https://github.com/AndMaverick/eval.forge) | Did this change make the system worse, and can we block the release? |
-| [drift.watch](https://github.com/AndMaverick/drift.watch) | Has the world moved away from what the model was built on? |
+| **eval.forge** (proprietary) | Did this change make the system worse, and can we block the release? |
+| **drift.watch** (proprietary) | Has the world moved away from what the model was built on? |
 | [guard.rails](https://github.com/AndMaverick/guard.rails) | What is leaking out, and what is being injected in? |
-| [prompt.vault](https://github.com/AndMaverick/prompt.vault) | Who changed the prompt, what changed, and can we roll it back? |
+| **prompt.vault** (proprietary) | Who changed the prompt, what changed, and can we roll it back? |
 | [incident.log](https://github.com/AndMaverick/incident.log) | How severe is this failure, who owns it, and did we miss the SLA? |
-| [agent.trace](https://github.com/AndMaverick/agent.trace) | Where did the agent run spend its time and money? |
+| **agent.trace** (proprietary) | Where did the agent run spend its time and money? |
 | [lex.machine](https://github.com/AndMaverick/lex.machine) | Which EU AI Act, NIST AI RMF, and GDPR controls do we have evidence for? |
 
 ### III. Enterprise AI strategy
@@ -91,7 +93,7 @@ For leaders deciding what to build, what to buy, and where to invest. Read the t
 | [readiness.index](https://github.com/AndMaverick/readiness.index) | How ready are we, which gap matters most, and in what order do we close them? |
 | [vendor.score](https://github.com/AndMaverick/vendor.score) | Does the winning vendor survive a change in our priorities? |
 | [orchestra.dsl](https://github.com/AndMaverick/orchestra.dsl) | What will this AI workflow cost, how long will it take, and where does a human approve? |
-| [context.engine](https://github.com/AndMaverick/context.engine) | What belongs in the context window when the budget is fixed? |
+| **context.engine** (proprietary) | What belongs in the context window when the budget is fixed? |
 | [playbook.compiler](https://github.com/AndMaverick/playbook.compiler) | Are our operating playbooks complete, numbered, owned, and checkable? |
 
 ### IV. Sovereign and multilingual AI
