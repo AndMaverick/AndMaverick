@@ -11,13 +11,15 @@
 
 ---
 
-### I design the architecture behind enterprise and sovereign AI, and I lead every engagement myself.
+### I build AI architecture that lets institutions move with confidence and control.
 
-I worked at OpenAI, led AI for product experience at Spotify for a platform serving 675 million people, advised Coinbase, and helped build infrastructure at Stripe. I'm based in Dubai and work across North America, Europe, Asia-Pacific, and the Gulf.
+At Spotify, I led AI product experience for a platform serving 675 million people. At OpenAI, I worked on product and content strategy during the GPT-2 and GPT-3 years and served as a hiring manager. I advised Coinbase and helped build infrastructure at Stripe. Today I bring that operating experience to the leaders shaping what AI does next.
 
-What follows is not a portfolio of demos. Each repository is a working, tested answer to a problem that organizations are paying real money to get wrong. Find the problem you recognize.
+A high-stakes AI decision deserves a builder in the room. I work directly with CEOs, boards, government leaders, and technical teams to turn ambition into architecture: what to build, how it acts, where it needs controls, and how the institution knows it is ready to move. I lead each mandate personally, from the architecture decision through build priorities and launch gates.
 
-Some of this work is proprietary AndMaverick software: route.sense, eval.forge, drift.watch, prompt.vault, agent.trace, context.engine, imperium, workflow.fabric, stream.forge, transaction.engine, query.engine and identity.core. The source is readable. Reading it does not grant a licence to use it. The earlier public releases of the first six keep their MIT licence, and the published drift.watch baseline still runs in the Control Room. To see one working against your own architecture, [begin a conversation](https://calendly.com/andmaverick?utm_source=github&utm_medium=profile&utm_campaign=proprietary).
+**Start here:** [Enter the Control Room](https://andmaverick.github.io/control-room/?utm_source=github&utm_medium=profile&utm_campaign=executive-path) to see the tools at work; explore the [MAO reference architecture](https://github.com/AndMaverick/mao-framework); or use the [AI Decision Workbench](https://github.com/AndMaverick/ai-decision-workbench) to structure a build, buy, redesign, or stop decision.
+
+Some AndMaverick software is proprietary: route.sense, eval.forge, drift.watch, prompt.vault, agent.trace, context.engine, imperium, workflow.fabric, stream.forge, transaction.engine, query.engine and identity.core. Source visibility, licensing, and use rights are stated by project. The earlier public releases of the first six retain their MIT licences, and the published drift.watch baseline runs in the Control Room. To examine a component against your architecture, [request a private architecture review](https://calendly.com/andmaverick?utm_source=github&utm_medium=profile&utm_campaign=proprietary).
 
 ---
 
@@ -25,7 +27,7 @@ Some of this work is proprietary AndMaverick software: route.sense, eval.forge, 
 
 <p align="center"><a href="https://andmaverick.github.io/control-room/?utm_source=github&utm_medium=profile&utm_campaign=controlroom&utm_content=preview"><img src="assets/controlroom-preview.svg" alt="The AndMaverick Control Room. You have a $12 million AI program. Let's find out whether it survives production." width="100%"></a></p>
 
-A private, interactive demonstration. Choose a global bank, a sovereign program or a consumer AI company, break the system, and watch five of these tools diagnose a simulated production failure. The inputs are synthetic and labelled as such. Every analytical result is the return value of the real code in this profile, running in your browser.
+Choose an environment and break the system. The Control Room runs five AndMaverick tools against a synthetic production failure, then shows the inputs, executed outputs, derived calculations, and source verification. The scenario is synthetic. The execution is real, in your browser.
 
 **[Enter the Control Room](https://andmaverick.github.io/control-room/?utm_source=github&utm_medium=profile&utm_campaign=controlroom&utm_content=enter)** &nbsp;·&nbsp; **[The Receipts](https://andmaverick.github.io/control-room/receipts.html?utm_source=github&utm_medium=profile&utm_campaign=controlroom&utm_content=receipts)** &nbsp;·&nbsp; **[The Million Dollar Question](https://andmaverick.github.io/control-room/question.html?utm_source=github&utm_medium=profile&utm_campaign=controlroom&utm_content=question)**
 
@@ -169,20 +171,14 @@ The problem areas I have worked in, and the repositories that take the same prob
 
 ---
 
-## Work with me
+## Bring me the decision
 
-AndMaverick works with sovereign wealth funds, governments, frontier AI companies, and enterprises. There is no team to hand you to. I lead each mandate personally.
+I work with sovereign wealth funds, governments, frontier AI companies, and enterprises where AI changes the economics, operating model, or institutional risk. The mandate is led by me personally.
 
-If one of the problems above is yours, the next step is a conversation.
+A private architecture review gives your leadership and technical team a clear decision brief: the system map, the assumptions that matter, the material failure paths, the accountable owners, and the next gate for investment, pilot, or launch. Bring the decision your organization needs to make. We will put the architecture behind it on the table.
 
 <p align="center">
   <a href="https://andmaverick.github.io/control-room/?utm_source=github&utm_medium=profile&utm_campaign=review&utm_content=work-with-me#review"><b>REQUEST A PRIVATE ARCHITECTURE REVIEW</b></a>
-</p>
-
-<p align="center">
-  <a href="https://calendly.com/andmaverick?utm_source=github&utm_medium=profile&utm_campaign=footer"><b>BEGIN A CONVERSATION</b></a> &nbsp;·&nbsp;
-  <a href="https://www.andmaverick.com/mao-index?utm_source=github&utm_medium=profile&utm_campaign=footer"><b>TAKE THE FREE MAO INDEX</b></a> &nbsp;·&nbsp;
-  <a href="mailto:andrew@andmaverick.com?subject=Speaking%20inquiry"><b>INQUIRE ABOUT SPEAKING</b></a>
 </p>
 
 ---
