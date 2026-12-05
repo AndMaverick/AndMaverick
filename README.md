@@ -37,12 +37,12 @@ Choose an environment and break the system. The Control Room runs five AndMaveri
 
 <table>
 <tr>
-<td width="50%"><img src="assets/card-economics.svg" alt="I. AI economics and capital. Where is the AI money actually going?"></td>
-<td width="50%"><img src="assets/card-reliability.svg" alt="II. Reliability, safety, governance. What happens when it fails in production?"></td>
+<td width="50%"><a href="https://github.com/AndMaverick/AndMaverick#i-ai-economics-and-capital"><img src="assets/card-economics.svg" alt="I. AI economics and capital. Where is the AI money actually going?"></a></td>
+<td width="50%"><a href="https://github.com/AndMaverick/AndMaverick#ii-reliability-safety-and-governance"><img src="assets/card-reliability.svg" alt="II. Reliability, safety, governance. What happens when it fails in production?"></a></td>
 </tr>
 <tr>
-<td width="50%"><img src="assets/card-strategy.svg" alt="III. Enterprise AI strategy. What do we build, buy, and fund first?"></td>
-<td width="50%"><img src="assets/card-sovereign.svg" alt="IV. Sovereign and multilingual AI. Whose rules, whose language, whose data?"></td>
+<td width="50%"><a href="https://github.com/AndMaverick/AndMaverick#iii-enterprise-ai-strategy"><img src="assets/card-strategy.svg" alt="III. Enterprise AI strategy. What do we build, buy, and fund first?"></a></td>
+<td width="50%"><a href="https://github.com/AndMaverick/AndMaverick#iv-sovereign-and-multilingual-ai"><img src="assets/card-sovereign.svg" alt="IV. Sovereign and multilingual AI. Whose rules, whose language, whose data?"></a></td>
 </tr>
 </table>
 
