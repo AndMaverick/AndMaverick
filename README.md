@@ -17,7 +17,7 @@ I worked at OpenAI, led AI for product experience at Spotify for a platform serv
 
 What follows is not a portfolio of demos. Each repository is a working, tested answer to a problem that organizations are paying real money to get wrong. Find the problem you recognize.
 
-Six of the tools below (route.sense, eval.forge, drift.watch, prompt.vault, agent.trace and context.engine) are now proprietary AndMaverick software and are no longer published as open source. Their earlier public releases keep their MIT licence, and the published drift.watch baseline still runs in the Control Room. To see one working against your own architecture, [begin a conversation](https://calendly.com/andmaverick?utm_source=github&utm_medium=profile&utm_campaign=proprietary).
+Some of this work is proprietary AndMaverick software: route.sense, eval.forge, drift.watch, prompt.vault, agent.trace, context.engine, imperium, workflow.fabric, stream.forge, transaction.engine, query.engine and identity.core. The source is readable. Reading it does not grant a licence to use it. The earlier public releases of the first six keep their MIT licence, and the published drift.watch baseline still runs in the Control Room. To see one working against your own architecture, [begin a conversation](https://calendly.com/andmaverick?utm_source=github&utm_medium=profile&utm_campaign=proprietary).
 
 ---
 
@@ -68,7 +68,7 @@ For leaders allocating real budget to AI infrastructure. Read the thinking first
 | [token.econ](https://github.com/AndMaverick/token.econ) | Does this product make money per user, and what price hits the margin we want? |
 | [roi.lens](https://github.com/AndMaverick/roi.lens) | What is the ROI of this use case as a range with odds, not one hopeful number? |
 | [build.buy](https://github.com/AndMaverick/build.buy) | Build or buy, over five years, at our cost of capital? |
-| **route.sense** (proprietary) | Which model actually earns its cost on our traffic? |
+| [route.sense](https://github.com/AndMaverick/route.sense) (proprietary) | Which model actually earns its cost on our traffic? |
 
 ### II. Reliability, safety, and governance
 
@@ -76,12 +76,12 @@ For organizations running systems whose failures have consequences. Read the thi
 
 | Repository | The question it answers |
 |---|---|
-| **eval.forge** (proprietary) | Did this change make the system worse, and can we block the release? |
-| **drift.watch** (proprietary) | Has the world moved away from what the model was built on? |
+| [eval.forge](https://github.com/AndMaverick/eval.forge) (proprietary) | Did this change make the system worse, and can we block the release? |
+| [drift.watch](https://github.com/AndMaverick/drift.watch) (proprietary) | Has the world moved away from what the model was built on? |
 | [guard.rails](https://github.com/AndMaverick/guard.rails) | What is leaking out, and what is being injected in? |
-| **prompt.vault** (proprietary) | Who changed the prompt, what changed, and can we roll it back? |
+| [prompt.vault](https://github.com/AndMaverick/prompt.vault) (proprietary) | Who changed the prompt, what changed, and can we roll it back? |
 | [incident.log](https://github.com/AndMaverick/incident.log) | How severe is this failure, who owns it, and did we miss the SLA? |
-| **agent.trace** (proprietary) | Where did the agent run spend its time and money? |
+| [agent.trace](https://github.com/AndMaverick/agent.trace) (proprietary) | Where did the agent run spend its time and money? |
 | [lex.machine](https://github.com/AndMaverick/lex.machine) | Which EU AI Act, NIST AI RMF, and GDPR controls do we have evidence for? |
 
 ### III. Enterprise AI strategy
@@ -93,7 +93,7 @@ For leaders deciding what to build, what to buy, and where to invest. Read the t
 | [readiness.index](https://github.com/AndMaverick/readiness.index) | How ready are we, which gap matters most, and in what order do we close them? |
 | [vendor.score](https://github.com/AndMaverick/vendor.score) | Does the winning vendor survive a change in our priorities? |
 | [orchestra.dsl](https://github.com/AndMaverick/orchestra.dsl) | What will this AI workflow cost, how long will it take, and where does a human approve? |
-| **context.engine** (proprietary) | What belongs in the context window when the budget is fixed? |
+| [context.engine](https://github.com/AndMaverick/context.engine) (proprietary) | What belongs in the context window when the budget is fixed? |
 | [playbook.compiler](https://github.com/AndMaverick/playbook.compiler) | Are our operating playbooks complete, numbered, owned, and checkable? |
 
 ### IV. Sovereign and multilingual AI
@@ -110,6 +110,51 @@ Every repository above is dependency-free Python with a test suite and continuou
 
 ---
 
+<!-- how-it-connects:start -->
+## How it connects
+
+The repositories, the essays and the career underneath them are one body of work. A cost problem leads to a trust problem, a trust problem leads to an engine, an engine leads to a border. Each repository links to its neighbours and to the essay that argues for it. This map is generated from [one file](connected/tissue.json).
+
+### By problem
+
+| Cluster | What it covers | Repositories |
+|---|---|---|
+| **The spine** | One architecture: Model, Action, Orchestration, with an audit trail. | [mao-framework](https://github.com/AndMaverick/mao-framework) |
+| **Money** | Where AI spend goes, whether it pays back, and which model earns its cost. | [model.ledger](https://github.com/AndMaverick/model.ledger), [token.econ](https://github.com/AndMaverick/token.econ), [roi.lens](https://github.com/AndMaverick/roi.lens), [build.buy](https://github.com/AndMaverick/build.buy), [token-ledger](https://github.com/AndMaverick/token-ledger), [route.sense](https://github.com/AndMaverick/route.sense) |
+| **Trust** | Evidence that an AI system did what it was allowed to do, and that nobody edited the record. | [imperium](https://github.com/AndMaverick/imperium), [guard.rails](https://github.com/AndMaverick/guard.rails), [lex.machine](https://github.com/AndMaverick/lex.machine), [incident.log](https://github.com/AndMaverick/incident.log), [eval.forge](https://github.com/AndMaverick/eval.forge), [drift.watch](https://github.com/AndMaverick/drift.watch), [prompt.vault](https://github.com/AndMaverick/prompt.vault), [agent.trace](https://github.com/AndMaverick/agent.trace) |
+| **Engines** | The plumbing underneath production AI: workflows, events, ledgers, identity, queries, context. | [orchestra.dsl](https://github.com/AndMaverick/orchestra.dsl), [playbook.compiler](https://github.com/AndMaverick/playbook.compiler), [context.engine](https://github.com/AndMaverick/context.engine), [workflow.fabric](https://github.com/AndMaverick/workflow.fabric), [stream.forge](https://github.com/AndMaverick/stream.forge), [transaction.engine](https://github.com/AndMaverick/transaction.engine), [query.engine](https://github.com/AndMaverick/query.engine), [identity.core](https://github.com/AndMaverick/identity.core) |
+| **Borders and language** | Whose jurisdiction, whose script, whose data. | [sovereign.map](https://github.com/AndMaverick/sovereign.map), [living-atlas](https://github.com/AndMaverick/living-atlas), [lisan](https://github.com/AndMaverick/lisan), [nusantara](https://github.com/AndMaverick/nusantara), [babel.fish](https://github.com/AndMaverick/babel.fish), [buoc.dau](https://github.com/AndMaverick/buoc.dau) |
+| **Judgment** | What to build, buy, fund or stop, decided before the spend. | [readiness.index](https://github.com/AndMaverick/readiness.index), [vendor.score](https://github.com/AndMaverick/vendor.score), [ai-decision-workbench](https://github.com/AndMaverick/ai-decision-workbench), [control-room](https://github.com/AndMaverick/control-room) |
+| **Text** | Plain text turned into measures, tasks and summaries. | [treppenwitz](https://github.com/AndMaverick/treppenwitz), [dewey.decimal](https://github.com/AndMaverick/dewey.decimal) |
+
+### Essay to code
+
+| Read | Run |
+|---|---|
+| [Closed Values: Hand Off Contracts for Untrusted Agents](https://coderlegion.com/35393/closed-values-hand-off-contracts-for-untrusted-agents) | [mao-framework](https://github.com/AndMaverick/mao-framework), [guard.rails](https://github.com/AndMaverick/guard.rails) |
+| [The Lethal Trifecta Test for Your Agent](https://coderlegion.com/34412/the-lethal-trifecta-test-for-your-agent) | [mao-framework](https://github.com/AndMaverick/mao-framework), [imperium](https://github.com/AndMaverick/imperium), [guard.rails](https://github.com/AndMaverick/guard.rails) |
+| [Nobody Signs for the Agent](https://blog.andmaverick.com/nobody-signs-for-the-agent) | [imperium](https://github.com/AndMaverick/imperium), [lex.machine](https://github.com/AndMaverick/lex.machine), [incident.log](https://github.com/AndMaverick/incident.log), [prompt.vault](https://github.com/AndMaverick/prompt.vault), [agent.trace](https://github.com/AndMaverick/agent.trace), [identity.core](https://github.com/AndMaverick/identity.core) |
+| [The Meter Is Running. Nobody Built the Architecture to Stop It.](https://blog.andmaverick.com/the-meter-is-running-nobody-built-the-architecture-to-stop-it) | [model.ledger](https://github.com/AndMaverick/model.ledger), [token.econ](https://github.com/AndMaverick/token.econ), [roi.lens](https://github.com/AndMaverick/roi.lens), [build.buy](https://github.com/AndMaverick/build.buy), [token-ledger](https://github.com/AndMaverick/token-ledger), [route.sense](https://github.com/AndMaverick/route.sense) |
+| [Your AI Has a Passport Problem](https://blog.andmaverick.com/your-ai-has-a-passport-problem) | [sovereign.map](https://github.com/AndMaverick/sovereign.map), [living-atlas](https://github.com/AndMaverick/living-atlas) |
+| [The Language They Did Not Build For](https://blog.andmaverick.com/the-language-they-did-not-build-for) | [lisan](https://github.com/AndMaverick/lisan), [nusantara](https://github.com/AndMaverick/nusantara), [babel.fish](https://github.com/AndMaverick/babel.fish), [buoc.dau](https://github.com/AndMaverick/buoc.dau) |
+| [The Job Nobody Has Yet](https://blog.andmaverick.com/the-job-nobody-has-yet) | [build.buy](https://github.com/AndMaverick/build.buy), [orchestra.dsl](https://github.com/AndMaverick/orchestra.dsl), [playbook.compiler](https://github.com/AndMaverick/playbook.compiler), [readiness.index](https://github.com/AndMaverick/readiness.index), [vendor.score](https://github.com/AndMaverick/vendor.score), [ai-decision-workbench](https://github.com/AndMaverick/ai-decision-workbench) |
+
+### Career to code
+
+The problem areas I have worked in, and the repositories that take the same problems on. The code is my own, written independently. None of it contains employer or client material.
+
+| Thread | Where | Repositories |
+|---|---|---|
+| **Developer platforms.** The original API, developer infrastructure, integrations and onboarding, technical documentation, early enterprise adoption. The problems here are the ones every platform meets: durable execution, identity, quotas, what goes in a request. | OpenAI, in the GPT-2 and GPT-3 era | [mao-framework](https://github.com/AndMaverick/mao-framework), [imperium](https://github.com/AndMaverick/imperium), [eval.forge](https://github.com/AndMaverick/eval.forge), [prompt.vault](https://github.com/AndMaverick/prompt.vault), [orchestra.dsl](https://github.com/AndMaverick/orchestra.dsl), [context.engine](https://github.com/AndMaverick/context.engine), [workflow.fabric](https://github.com/AndMaverick/workflow.fabric), [stream.forge](https://github.com/AndMaverick/stream.forge), [query.engine](https://github.com/AndMaverick/query.engine), [identity.core](https://github.com/AndMaverick/identity.core) |
+| **Production AI at scale.** The problems that show up after launch: quality you can measure, drift you can tell from noise, runs you can trace. | Spotify, leading AI for product experience, on a platform serving 675 million people | [incident.log](https://github.com/AndMaverick/incident.log), [eval.forge](https://github.com/AndMaverick/eval.forge), [drift.watch](https://github.com/AndMaverick/drift.watch), [agent.trace](https://github.com/AndMaverick/agent.trace), [route.sense](https://github.com/AndMaverick/route.sense) |
+| **Money movement and ledgers.** The problems: double-entry accounting, idempotency, reconciliation, knowing where every unit of value went. | Stripe (early), and Coinbase (advised) | [model.ledger](https://github.com/AndMaverick/model.ledger), [token.econ](https://github.com/AndMaverick/token.econ), [token-ledger](https://github.com/AndMaverick/token-ledger), [transaction.engine](https://github.com/AndMaverick/transaction.engine) |
+| **Capital allocation.** Decisions made against a cost of capital, as ranges with odds, with the owner named. | Yale MBA, 2020 | [token.econ](https://github.com/AndMaverick/token.econ), [roi.lens](https://github.com/AndMaverick/roi.lens), [build.buy](https://github.com/AndMaverick/build.buy), [readiness.index](https://github.com/AndMaverick/readiness.index), [vendor.score](https://github.com/AndMaverick/vendor.score), [ai-decision-workbench](https://github.com/AndMaverick/ai-decision-workbench) |
+| **Working across borders.** Sovereignty, residency and scripts that American defaults do not cover. | Dubai, with work across North America, Europe, Asia-Pacific and the Gulf | [sovereign.map](https://github.com/AndMaverick/sovereign.map), [living-atlas](https://github.com/AndMaverick/living-atlas), [lisan](https://github.com/AndMaverick/lisan), [nusantara](https://github.com/AndMaverick/nusantara), [babel.fish](https://github.com/AndMaverick/babel.fish), [buoc.dau](https://github.com/AndMaverick/buoc.dau) |
+
+<!-- how-it-connects:end -->
+
+---
+
 ## The record
 
 **Press.** The San Francisco Standard, July 2026: [Can't get an AI job? Hire someone who already has one](https://sfstandard.com/2026/07/14/ai-job-coach-industry/). The article describes me as a former product strategist at OpenAI and head of AI at Spotify.
@@ -118,7 +163,7 @@ Every repository above is dependency-free Python with a test suite and continuou
 
 **Writing.** [blog.andmaverick.com](https://blog.andmaverick.com/?utm_source=github&utm_medium=profile&utm_campaign=record) on AI economics, accountability, sovereignty, and language.
 
-**Advisory.** Selected organizations, as published at [andmaverick.com](https://www.andmaverick.com/?utm_source=github&utm_medium=profile&utm_campaign=record): Government of Australia, Government of New Zealand, Blackstone, Mayo Clinic, JPMorgan Chase, Microsoft, Suno, Temasek, G42, Sea Group.
+**Selected organizations.** As published at [andmaverick.com](https://www.andmaverick.com/?utm_source=github&utm_medium=profile&utm_campaign=record): Government of Australia, Government of New Zealand, Blackstone, Mayo Clinic, JPMorgan Chase, Microsoft, Suno, Temasek, G42, Sea Group.
 
 **Fiction.** I also write. [The Looming Horizon](https://www.youtube.com/@TheLoomingHorizon) is my dystopian novel, with a companion series on YouTube.
 

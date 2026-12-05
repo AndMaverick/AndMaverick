@@ -1,0 +1,647 @@
+{
+  "owner": "AndMaverick",
+  "hub_anchor": "https://github.com/AndMaverick/AndMaverick#how-it-connects",
+  "note": "Single source of truth for how the repositories, essays and career threads connect. Edit this file, then run build.py. Never link to or name anything outside this file.",
+  "clusters": {
+    "spine": {
+      "title": "The spine",
+      "line": "One architecture: Model, Action, Orchestration, with an audit trail."
+    },
+    "money": {
+      "title": "Money",
+      "line": "Where AI spend goes, whether it pays back, and which model earns its cost."
+    },
+    "trust": {
+      "title": "Trust",
+      "line": "Evidence that an AI system did what it was allowed to do, and that nobody edited the record."
+    },
+    "engines": {
+      "title": "Engines",
+      "line": "The plumbing underneath production AI: workflows, events, ledgers, identity, queries, context."
+    },
+    "borders": {
+      "title": "Borders and language",
+      "line": "Whose jurisdiction, whose script, whose data."
+    },
+    "judgment": {
+      "title": "Judgment",
+      "line": "What to build, buy, fund or stop, decided before the spend."
+    },
+    "text": {
+      "title": "Text",
+      "line": "Plain text turned into measures, tasks and summaries."
+    }
+  },
+  "posts": {
+    "closed-values": {
+      "title": "Closed Values: Hand Off Contracts for Untrusted Agents",
+      "url": "https://coderlegion.com/35393/closed-values-hand-off-contracts-for-untrusted-agents"
+    },
+    "trifecta": {
+      "title": "The Lethal Trifecta Test for Your Agent",
+      "url": "https://coderlegion.com/34412/the-lethal-trifecta-test-for-your-agent"
+    },
+    "signs": {
+      "title": "Nobody Signs for the Agent",
+      "url": "https://blog.andmaverick.com/nobody-signs-for-the-agent"
+    },
+    "meter": {
+      "title": "The Meter Is Running. Nobody Built the Architecture to Stop It.",
+      "url": "https://blog.andmaverick.com/the-meter-is-running-nobody-built-the-architecture-to-stop-it"
+    },
+    "passport": {
+      "title": "Your AI Has a Passport Problem",
+      "url": "https://blog.andmaverick.com/your-ai-has-a-passport-problem"
+    },
+    "language": {
+      "title": "The Language They Did Not Build For",
+      "url": "https://blog.andmaverick.com/the-language-they-did-not-build-for"
+    },
+    "job": {
+      "title": "The Job Nobody Has Yet",
+      "url": "https://blog.andmaverick.com/the-job-nobody-has-yet"
+    }
+  },
+  "career": {
+    "platform": {
+      "title": "Developer platforms",
+      "where": "OpenAI, in the GPT-2 and GPT-3 era",
+      "line": "The original API, developer infrastructure, integrations and onboarding, technical documentation, early enterprise adoption. The problems here are the ones every platform meets: durable execution, identity, quotas, what goes in a request."
+    },
+    "production": {
+      "title": "Production AI at scale",
+      "where": "Spotify, leading AI for product experience, on a platform serving 675 million people",
+      "line": "The problems that show up after launch: quality you can measure, drift you can tell from noise, runs you can trace."
+    },
+    "money": {
+      "title": "Money movement and ledgers",
+      "where": "Stripe (early), and Coinbase (advised)",
+      "line": "The problems: double-entry accounting, idempotency, reconciliation, knowing where every unit of value went."
+    },
+    "capital": {
+      "title": "Capital allocation",
+      "where": "Yale MBA, 2020",
+      "line": "Decisions made against a cost of capital, as ranges with odds, with the owner named."
+    },
+    "borders": {
+      "title": "Working across borders",
+      "where": "Dubai, with work across North America, Europe, Asia-Pacific and the Gulf",
+      "line": "Sovereignty, residency and scripts that American defaults do not cover."
+    }
+  },
+  "repos": {
+    "mao-framework": {
+      "cluster": "spine",
+      "line": "Model, Action, Orchestration: decide whether an AI system may act before it does, and keep evidence.",
+      "posts": [
+        "closed-values",
+        "trifecta"
+      ],
+      "career": [
+        "platform"
+      ]
+    },
+    "imperium": {
+      "cluster": "trust",
+      "line": "Executable institutional rules, deterministic enforcement and a verifiable execution record for AI agents.",
+      "posts": [
+        "signs",
+        "trifecta"
+      ],
+      "career": [
+        "platform"
+      ]
+    },
+    "guard.rails": {
+      "cluster": "trust",
+      "line": "Finds personal data, secrets and prompt injection, and says where a filter stops.",
+      "posts": [
+        "trifecta",
+        "closed-values"
+      ],
+      "career": []
+    },
+    "lex.machine": {
+      "cluster": "trust",
+      "line": "Governance controls as code that passes or fails, with the evidence written down.",
+      "posts": [
+        "signs"
+      ],
+      "career": []
+    },
+    "incident.log": {
+      "cluster": "trust",
+      "line": "Severity, ownership and SLA for AI failures.",
+      "posts": [
+        "signs"
+      ],
+      "career": [
+        "production"
+      ]
+    },
+    "eval.forge": {
+      "cluster": "trust",
+      "line": "Evaluation that reports how far a number can be trusted, and gates releases on it.",
+      "posts": [],
+      "career": [
+        "production",
+        "platform"
+      ]
+    },
+    "drift.watch": {
+      "cluster": "trust",
+      "line": "Drift detection that tells drift from sampling noise.",
+      "posts": [],
+      "career": [
+        "production"
+      ]
+    },
+    "prompt.vault": {
+      "cluster": "trust",
+      "line": "Version control for prompts with an audit trail you can verify.",
+      "posts": [
+        "signs"
+      ],
+      "career": [
+        "platform"
+      ]
+    },
+    "agent.trace": {
+      "cluster": "trust",
+      "line": "Tracing for agent runs: time, cost and a hash chain so an edit shows.",
+      "posts": [
+        "signs"
+      ],
+      "career": [
+        "production"
+      ]
+    },
+    "model.ledger": {
+      "cluster": "money",
+      "line": "Accounts for every model call in exact decimals and explains a change in spend.",
+      "posts": [
+        "meter"
+      ],
+      "career": [
+        "money"
+      ]
+    },
+    "token.econ": {
+      "cluster": "money",
+      "line": "Unit economics per user, and the price that reaches the margin you want.",
+      "posts": [
+        "meter"
+      ],
+      "career": [
+        "money",
+        "capital"
+      ]
+    },
+    "roi.lens": {
+      "cluster": "money",
+      "line": "ROI of an AI use case as a range with odds.",
+      "posts": [
+        "meter"
+      ],
+      "career": [
+        "capital"
+      ]
+    },
+    "build.buy": {
+      "cluster": "money",
+      "line": "Build or buy over five years at your cost of capital.",
+      "posts": [
+        "meter",
+        "job"
+      ],
+      "career": [
+        "capital"
+      ]
+    },
+    "token-ledger": {
+      "cluster": "money",
+      "line": "Attributed unit economics from an AI usage export, reconciled to the invoice.",
+      "posts": [
+        "meter"
+      ],
+      "career": [
+        "money"
+      ]
+    },
+    "route.sense": {
+      "cluster": "money",
+      "line": "Model routing that learns which model earns its cost.",
+      "posts": [
+        "meter"
+      ],
+      "career": [
+        "production"
+      ]
+    },
+    "orchestra.dsl": {
+      "cluster": "engines",
+      "line": "An AI workflow as a small language: validate it, cost it, find where a human approves.",
+      "posts": [
+        "job"
+      ],
+      "career": [
+        "platform"
+      ]
+    },
+    "playbook.compiler": {
+      "cluster": "engines",
+      "line": "Operating playbooks that parse, lint and report progress.",
+      "posts": [
+        "job"
+      ],
+      "career": []
+    },
+    "context.engine": {
+      "cluster": "engines",
+      "line": "Packs the most valuable, least redundant chunks into a token budget and records why.",
+      "posts": [],
+      "career": [
+        "platform"
+      ]
+    },
+    "workflow.fabric": {
+      "cluster": "engines",
+      "line": "Durable, event-sourced workflow orchestration on the standard library and one SQLite file.",
+      "posts": [],
+      "career": [
+        "platform"
+      ]
+    },
+    "stream.forge": {
+      "cluster": "engines",
+      "line": "Replicated event streaming in Go with no dependencies beyond the standard library.",
+      "posts": [],
+      "career": [
+        "platform"
+      ]
+    },
+    "transaction.engine": {
+      "cluster": "engines",
+      "line": "Double-entry ledger and payment engine with a crash-safe, hash-chained journal.",
+      "posts": [],
+      "career": [
+        "money"
+      ]
+    },
+    "query.engine": {
+      "cluster": "engines",
+      "line": "An analytical SQL database in Rust with a write-ahead log and vectorised execution.",
+      "posts": [],
+      "career": [
+        "platform"
+      ]
+    },
+    "identity.core": {
+      "cluster": "engines",
+      "line": "Identity, OAuth and OpenID Connect, SCIM and policy for multi-tenant software.",
+      "posts": [
+        "signs"
+      ],
+      "career": [
+        "platform"
+      ]
+    },
+    "sovereign.map": {
+      "cluster": "borders",
+      "line": "Who stands behind your AI stack, and whether your architecture breaks your own residency rules.",
+      "posts": [
+        "passport"
+      ],
+      "career": [
+        "borders"
+      ]
+    },
+    "living-atlas": {
+      "cluster": "borders",
+      "line": "Dated, sourced claims about who owns, operates and hosts AI infrastructure.",
+      "posts": [
+        "passport"
+      ],
+      "career": [
+        "borders"
+      ]
+    },
+    "lisan": {
+      "cluster": "borders",
+      "line": "Arabic text normalization, cross-script name matching and search.",
+      "posts": [
+        "language"
+      ],
+      "career": [
+        "borders"
+      ]
+    },
+    "nusantara": {
+      "cluster": "borders",
+      "line": "Rupiah, Indonesian dates, phone numbers and slang in AI pipelines.",
+      "posts": [
+        "language"
+      ],
+      "career": [
+        "borders"
+      ]
+    },
+    "babel.fish": {
+      "cluster": "borders",
+      "line": "Translation that adapts to culture and can prove the result is still true.",
+      "posts": [
+        "language"
+      ],
+      "career": [
+        "borders"
+      ]
+    },
+    "buoc.dau": {
+      "cluster": "borders",
+      "line": "Counting Vietnamese, Chinese, Japanese and Korean text correctly.",
+      "posts": [
+        "language"
+      ],
+      "career": [
+        "borders"
+      ]
+    },
+    "readiness.index": {
+      "cluster": "judgment",
+      "line": "How ready you are, which gap matters most, and the order to close them.",
+      "posts": [
+        "job"
+      ],
+      "career": [
+        "capital"
+      ]
+    },
+    "vendor.score": {
+      "cluster": "judgment",
+      "line": "Whether the winning vendor survives a change in your priorities.",
+      "posts": [
+        "job"
+      ],
+      "career": [
+        "capital"
+      ]
+    },
+    "ai-decision-workbench": {
+      "cluster": "judgment",
+      "line": "Build, buy, redesign or stop, in one decision brief with a named owner.",
+      "posts": [
+        "job"
+      ],
+      "career": [
+        "capital"
+      ]
+    },
+    "control-room": {
+      "cluster": "judgment",
+      "line": "A live demonstration where the analytical results are return values of the real code.",
+      "posts": [],
+      "career": []
+    },
+    "treppenwitz": {
+      "cluster": "text",
+      "line": "Tasks, key terms and summaries from plain notes and logs, in German and English.",
+      "posts": [],
+      "career": []
+    },
+    "dewey.decimal": {
+      "cluster": "text",
+      "line": "Text measures from one specification and three implementations that print the same bytes.",
+      "posts": [],
+      "career": []
+    }
+  },
+  "edges": [
+    [
+      "mao-framework",
+      "imperium",
+      "MAO is the reference architecture in code anyone can read in an afternoon. Imperium builds the same idea for an institution: written rules, deterministic enforcement, a verifiable record."
+    ],
+    [
+      "mao-framework",
+      "guard.rails",
+      "MAO decides whether an action may run. guard.rails inspects the text moving through it."
+    ],
+    [
+      "mao-framework",
+      "orchestra.dsl",
+      "MAO governs a run. orchestra.dsl checks and prices the workflow before it runs."
+    ],
+    [
+      "mao-framework",
+      "model.ledger",
+      "MAO sets a budget per step. model.ledger accounts for what was spent."
+    ],
+    [
+      "model.ledger",
+      "token.econ",
+      "model.ledger says where the bill went. token.econ says whether the product earns it back."
+    ],
+    [
+      "model.ledger",
+      "token-ledger",
+      "Two views of the same invoice: per-call accounting, and attributed unit economics from a usage export."
+    ],
+    [
+      "token.econ",
+      "roi.lens",
+      "Margin per user, and return per use case as a range with odds."
+    ],
+    [
+      "roi.lens",
+      "build.buy",
+      "roi.lens sizes the return. build.buy tests the five-year choice against your cost of capital."
+    ],
+    [
+      "build.buy",
+      "vendor.score",
+      "build.buy asks whether to buy. vendor.score asks which vendor survives a change of priorities."
+    ],
+    [
+      "token-ledger",
+      "route.sense",
+      "token-ledger shows a routing what-if on past spend. route.sense learns the routing as traffic arrives."
+    ],
+    [
+      "route.sense",
+      "eval.forge",
+      "A router needs a quality signal. eval.forge says how far a quality number can be trusted."
+    ],
+    [
+      "eval.forge",
+      "drift.watch",
+      "eval.forge gates a change before release. drift.watch watches the world move after it."
+    ],
+    [
+      "prompt.vault",
+      "eval.forge",
+      "A prompt change is a release. prompt.vault versions it and eval.forge decides whether it ships."
+    ],
+    [
+      "context.engine",
+      "prompt.vault",
+      "context.engine decides what enters the window. prompt.vault versions the instructions around it."
+    ],
+    [
+      "drift.watch",
+      "control-room",
+      "The published drift.watch baseline runs inside the Control Room."
+    ],
+    [
+      "guard.rails",
+      "control-room",
+      "guard.rails is one of the tools the Control Room runs, including the attack it misses on purpose."
+    ],
+    [
+      "agent.trace",
+      "incident.log",
+      "agent.trace records what a run did. incident.log decides how severe the failure was and who owns it."
+    ],
+    [
+      "incident.log",
+      "lex.machine",
+      "incident.log tracks failures against an SLA. lex.machine ties controls to the evidence for them."
+    ],
+    [
+      "lex.machine",
+      "imperium",
+      "lex.machine maps controls to evidence. Imperium produces the execution records that evidence can point to."
+    ],
+    [
+      "guard.rails",
+      "imperium",
+      "guard.rails filters content. Imperium enforces institutional rules on actions."
+    ],
+    [
+      "imperium",
+      "agent.trace",
+      "Both keep a hash chain so a later edit shows."
+    ],
+    [
+      "imperium",
+      "identity.core",
+      "Imperium decides what an agent may do. identity.core decides who it is."
+    ],
+    [
+      "imperium",
+      "transaction.engine",
+      "Both keep a hash-chained record that a later edit cannot hide."
+    ],
+    [
+      "orchestra.dsl",
+      "playbook.compiler",
+      "orchestra.dsl checks a workflow in code. playbook.compiler checks the human playbook around it."
+    ],
+    [
+      "orchestra.dsl",
+      "workflow.fabric",
+      "orchestra.dsl asks what a workflow will cost before it runs. workflow.fabric runs durable workflows and replays them."
+    ],
+    [
+      "workflow.fabric",
+      "stream.forge",
+      "workflow.fabric keeps state in one file. stream.forge moves events between services."
+    ],
+    [
+      "stream.forge",
+      "transaction.engine",
+      "Events in, double-entry journal out."
+    ],
+    [
+      "transaction.engine",
+      "query.engine",
+      "The journal writes the facts. query.engine answers analytical questions over them."
+    ],
+    [
+      "transaction.engine",
+      "model.ledger",
+      "The same discipline at two scales: every unit accounted for, to the last decimal."
+    ],
+    [
+      "identity.core",
+      "sovereign.map",
+      "identity.core says who holds access. sovereign.map says whose jurisdiction the data sits in."
+    ],
+    [
+      "sovereign.map",
+      "living-atlas",
+      "sovereign.map checks an architecture against your rules. living-atlas holds the dated, sourced ownership facts the rules depend on."
+    ],
+    [
+      "lisan",
+      "nusantara",
+      "Arabic and Indonesian text both start with normalization."
+    ],
+    [
+      "lisan",
+      "babel.fish",
+      "lisan normalizes Arabic. babel.fish asks whether a translation is still true."
+    ],
+    [
+      "nusantara",
+      "buoc.dau",
+      "Southeast Asian text handling, from currency and dates to counting Vietnamese correctly."
+    ],
+    [
+      "buoc.dau",
+      "dewey.decimal",
+      "Counting and measuring text across scripts."
+    ],
+    [
+      "treppenwitz",
+      "dewey.decimal",
+      "Both read plain German and English text and return structure."
+    ],
+    [
+      "readiness.index",
+      "vendor.score",
+      "readiness.index ranks the gaps. vendor.score tests the vendor choice that closes them."
+    ],
+    [
+      "readiness.index",
+      "playbook.compiler",
+      "readiness.index finds the gap. playbook.compiler checks the playbook that closes it."
+    ],
+    [
+      "ai-decision-workbench",
+      "build.buy",
+      "The workbench frames build, buy, redesign or stop. build.buy runs the five-year numbers."
+    ],
+    [
+      "ai-decision-workbench",
+      "roi.lens",
+      "The workbench puts the decision on one page. roi.lens supplies the range behind the return."
+    ]
+  ],
+  "frozen": [
+    "eval.forge",
+    "agent.trace",
+    "context.engine",
+    "route.sense",
+    "drift.watch",
+    "prompt.vault",
+    "query.engine",
+    "transaction.engine",
+    "stream.forge",
+    "workflow.fabric",
+    "identity.core"
+  ],
+  "proprietary": [
+    "eval.forge",
+    "agent.trace",
+    "context.engine",
+    "route.sense",
+    "drift.watch",
+    "prompt.vault",
+    "query.engine",
+    "transaction.engine",
+    "stream.forge",
+    "workflow.fabric",
+    "identity.core",
+    "imperium"
+  ]
+}
