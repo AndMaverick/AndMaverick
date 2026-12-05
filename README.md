@@ -15,6 +15,16 @@
 
 At Spotify, I led AI product experience for a platform serving 675 million people. At OpenAI, I worked on product and content strategy during the GPT-2 and GPT-3 years and served as a hiring manager. I advised Coinbase and helped build infrastructure at Stripe. Today I bring that operating experience to the leaders shaping what AI does next.
 
+## Why bring AndMaverick into this decision now?
+
+Because the expensive moment is before the commitment: before the model, vendor, architecture, or deployment path is locked in. Bring AndMaverick in while the decision can still change.
+
+I work with your executive and technical leaders to expose the consequential trade-offs, set the architecture and controls, and turn the decision into an owned plan your team can execute.
+
+**[Put the decision on the table](https://calendly.com/andmaverick?utm_source=github&utm_medium=profile&utm_campaign=why-now)** — bring the investment, system, or launch decision you need to make.
+
+---
+
 A high-stakes AI decision deserves a builder in the room. I work directly with CEOs, boards, government leaders, and technical teams to turn ambition into architecture: what to build, how it acts, where it needs controls, and how the institution knows it is ready to move. I lead each mandate personally, from the architecture decision through build priorities and launch gates.
 
 **Start here:** [Enter the Control Room](https://andmaverick.github.io/control-room/?utm_source=github&utm_medium=profile&utm_campaign=executive-path) to see the tools at work; explore the [MAO reference architecture](https://github.com/AndMaverick/mao-framework); or use the [AI Decision Workbench](https://github.com/AndMaverick/ai-decision-workbench) to structure a build, buy, redesign, or stop decision.
